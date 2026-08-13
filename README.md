@@ -6,6 +6,8 @@ Projeto desenvolvido como desafio prático de **HTML e CSS**, com foco na aplica
 
 O projeto faz parte da minha formação complementar em desenvolvimento Front-end pela **DIO** e foi utilizado para consolidar conhecimentos relacionados a **CSS Animations, Transitions, Transform, Hover Effects, Flexbox, CSS Grid e organização visual de interfaces**.
 
+🌐 **[Ver projeto online](https://dimelobarros.github.io/trilha-css-desafio-animacoes/)**
+
 ---
 
 ## Sobre o projeto
