@@ -6,7 +6,7 @@ Projeto desenvolvido como desafio prático de **HTML e CSS**, com foco na aplica
 
 O projeto faz parte da minha formação complementar em desenvolvimento Front-end pela **DIO** e foi utilizado para consolidar conhecimentos relacionados a **CSS Animations, Transitions, Transform, Hover Effects, Flexbox, CSS Grid e organização visual de interfaces**.
 
-🌐 **[Ver projeto online](https://dimelobarros.github.io/trilha-css-desafio-animacoes/)**
+🌐 **[Ver projeto online](https://diegodemelo.github.io/trilha-css-desafio-animacoes/)**
 
 ## Demonstração
 
@@ -562,7 +562,7 @@ Alinhamento e distribuição dos elementos da interface.
 Clone o repositório:
 
 ```bash
-git clone https://github.com/dimelobarros/trilha-css-desafio-animacoes.git
+git clone https://github.com/diegodemelo/trilha-css-desafio-animacoes.git
 ```
 
 Entre no diretório:
@@ -633,7 +633,6 @@ Como projeto de estudos, futuras melhorias podem incluir:
 - validações adicionais do formulário;
 - implementação de autenticação real em outro contexto de estudo;
 - otimização dos assets;
-- publicação de uma demonstração online.
 
 ---
 
@@ -658,7 +657,7 @@ JavaScript • TypeScript • React • Next.js • Node.js • PostgreSQL
 [Diego de Melo](https://br.linkedin.com/in/diego-de-melo-0a02b739b)
 
 **GitHub:**  
-[@dimelobarros](https://github.com/dimelobarros)
+[@diegodemelo](https://github.com/diegodemelo)
 
 ---
 
