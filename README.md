@@ -8,6 +8,20 @@ O projeto faz parte da minha formação complementar em desenvolvimento Front-en
 
 🌐 **[Ver projeto online](https://dimelobarros.github.io/trilha-css-desafio-animacoes/)**
 
+## Demonstração
+
+### Página inicial
+
+![HBO Max - página inicial](docs/screenshots/hbo-home.png)
+
+### Efeito 3D nos planos
+
+![HBO Max - interação em perspectiva nos planos](docs/screenshots/hbo-planos-hover.png)
+
+### Hover nos cards de conteúdo
+
+![HBO Max - efeito de hover nos cards de conteúdo](docs/screenshots/hbo-conteudos-hover.png)
+
 ---
 
 ## Sobre o projeto
